@@ -17,10 +17,18 @@ My first data project: cleaning and exploring a dataset of movies and TV shows, 
 - Top movies from the 1990s with a high IMDb score: *GoodFellas, Se7en, Forrest Gump, Léon: The Professional*
 - `categorize_imdb_score("Taxi Driver")` → **Good**
 
+## How to run
+```bash
+pip install -r requirements.txt
+jupyter notebook notebook.ipynb
+```
+The notebook expects the data at `/datasets/movies_and_shows.csv`. The data belongs to TripleTen, so it isn't included here.
+
 ## Tools
 Python, pandas, Jupyter Notebook
 
 ## Files
+- `requirements.txt`: Python packages needed
 - `notebook.ipynb`: the full analysis
 
 ---
